@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Display property</title>
+    <style>
+        *{
+          margin:0px;
+          padding:2px;
+        }
+
+        .box {
+            border: 2px solid blue;
+            display:inline-block;
+            /* inline prevents padding from top */
+            padding:45px;
+            margin:34px;
+            width:344px;
+            /* display:none makes both box and sapce disappear */
+            /* visibility:hidden space remains the same while box disappears */
+
+
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="box">
+        i am a box
+    </div>
+    <div class="box">
+        also a nice box
+    </div>
+    <span>i am a girl</span>
+    <span>also a student</span>
+</body>
+
+</html>
